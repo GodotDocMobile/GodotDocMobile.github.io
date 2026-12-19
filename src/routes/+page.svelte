@@ -57,7 +57,7 @@
 				The Ultimate Offline Godot Class Reference.
 			{/snippet}
 			{#snippet paragraph()}High-performance documentation for every major Godot version, right in
-				your pocket. Covering version 2.0 to 4.6.
+				your pocket. Covering version 2.0 to 4.8.
 			{/snippet}
 			<a href="#download"
 				><Button size="xl" class="mr-3 inline-flex items-center justify-center"

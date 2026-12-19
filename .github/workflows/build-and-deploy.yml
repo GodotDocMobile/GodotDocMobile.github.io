@@ -2,7 +2,8 @@ name: Deploy SvelteKit & Doc Assets
 
 on:
   schedule:
-    - cron: '15 3 * * *'
+    # Weekly on Monday at 03:15 UTC
+    - cron: '15 3 * * 1'
   push:
     branches:
       - main
